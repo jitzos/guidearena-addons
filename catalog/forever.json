@@ -1,5 +1,1363 @@
 {
   "schemaVersion": 1,
   "game": "wow-forever",
-  "addons": []
+  "addons": [
+    {
+      "id": "addongazette",
+      "name": "AddonGazette",
+      "category": "Interface",
+      "author": "SimonJackNine",
+      "version": "1.0.0",
+      "interfaces": [
+        16001
+      ],
+      "folders": [
+        "AddonGazette"
+      ],
+      "toc": "AddonGazette.toc",
+      "license": "MIT",
+      "licenseSha256": "87065e3b30f781f4555450ee9e71e6bc18fbe48cb19866b658b4ccac358221de",
+      "licenseUrl": "https://github.com/simonjacknine/addongazette/blob/89abade51109baee22f60c069e20f72ee2b1f1a0/LICENSE",
+      "source": "https://github.com/simonjacknine/addongazette/tree/89abade51109baee22f60c069e20f72ee2b1f1a0",
+      "revision": "89abade51109baee22f60c069e20f72ee2b1f1a0",
+      "sha256": "cc6c5aff72d6ea73a5eb36093ef51b1bf68624168724868a327d905a9f872821",
+      "size": 42400,
+      "dependencies": [],
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-5ae2978570aabf0ebd24/AddonGazette.zip"
+    },
+    {
+      "id": "auctionstatfilter",
+      "name": "AuctionStatFilter",
+      "category": "Economy",
+      "author": "Eric",
+      "version": "0.1.1",
+      "interfaces": [
+        16001
+      ],
+      "folders": [
+        "AuctionStatFilter"
+      ],
+      "toc": "AuctionStatFilter.toc",
+      "license": "MIT",
+      "licenseSha256": "7a768bd57e37b41e59c1941ab381bc879c8e8a1a57476428f77d7b3ab7fa62b0",
+      "licenseUrl": "https://github.com/ericosg/wow-forever-addons/blob/1d4e551707dc467d9bd70d680ed4c57a21cdf0b2/LICENSE",
+      "source": "https://github.com/ericosg/wow-forever-addons/tree/1d4e551707dc467d9bd70d680ed4c57a21cdf0b2",
+      "revision": "1d4e551707dc467d9bd70d680ed4c57a21cdf0b2",
+      "sha256": "9677bcfa46ffa3228833057d2ef1281644b2d5f7d998461e05e9f41f87e13cbe",
+      "size": 12986,
+      "dependencies": [],
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-5ae2978570aabf0ebd24/AuctionStatFilter.zip"
+    },
+    {
+      "id": "auctionsuffixprice",
+      "name": "AuctionSuffixPrice",
+      "category": "Economy",
+      "author": "Eric",
+      "version": "0.2.0",
+      "interfaces": [
+        16001
+      ],
+      "folders": [
+        "AuctionSuffixPrice"
+      ],
+      "toc": "AuctionSuffixPrice.toc",
+      "license": "MIT",
+      "licenseSha256": "7a768bd57e37b41e59c1941ab381bc879c8e8a1a57476428f77d7b3ab7fa62b0",
+      "licenseUrl": "https://github.com/ericosg/wow-forever-addons/blob/1d4e551707dc467d9bd70d680ed4c57a21cdf0b2/LICENSE",
+      "source": "https://github.com/ericosg/wow-forever-addons/tree/1d4e551707dc467d9bd70d680ed4c57a21cdf0b2",
+      "revision": "1d4e551707dc467d9bd70d680ed4c57a21cdf0b2",
+      "sha256": "25a04c94b277c0e78f4902da1339f0ff061537db85cc76d3b6a04dcbe9706187",
+      "size": 16581,
+      "dependencies": [],
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-5ae2978570aabf0ebd24/AuctionSuffixPrice.zip"
+    },
+    {
+      "id": "auctionwell",
+      "name": "Auctionwell",
+      "category": "Economy",
+      "author": "tuma",
+      "version": "1.1.0",
+      "interfaces": [
+        16001
+      ],
+      "folders": [
+        "Auctionwell"
+      ],
+      "toc": "Auctionwell.toc",
+      "license": "MIT",
+      "licenseSha256": "2783f69d52a7e7e0fa3580e39f23335f0dc74561b18b814fd7109f05cafb9819",
+      "licenseUrl": "https://github.com/sirTurbisCZ/wow-forever-addons/blob/45aea8c2f2924d5ed639e2de3da5c19a753b9205/LICENSE",
+      "source": "https://github.com/sirTurbisCZ/wow-forever-addons/tree/45aea8c2f2924d5ed639e2de3da5c19a753b9205",
+      "revision": "45aea8c2f2924d5ed639e2de3da5c19a753b9205",
+      "sha256": "29434882f52e4bd4d39f89dff2603a50ef4547ebcae4e4cf8dec22c76e9ff977",
+      "size": 109526,
+      "dependencies": [],
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-5ae2978570aabf0ebd24/Auctionwell.zip"
+    },
+    {
+      "id": "azerothnotes",
+      "name": "AzerothNotes",
+      "category": "Interface",
+      "author": "Plangfromwow",
+      "version": "0.4.0",
+      "interfaces": [
+        16001
+      ],
+      "folders": [
+        "AzerothNotes"
+      ],
+      "toc": "AzerothNotes.toc",
+      "license": "MIT",
+      "licenseSha256": "5da2ffb360e450737935e09931560b61b7dd3725f9764db1d6caede9fd0cba5a",
+      "licenseUrl": "https://github.com/Plangfromwow/azeroth-notes/blob/b2f0c8109c474ff1de6ecc3dc6f6569d6dad9f33/LICENSE",
+      "source": "https://github.com/Plangfromwow/azeroth-notes/tree/b2f0c8109c474ff1de6ecc3dc6f6569d6dad9f33",
+      "revision": "b2f0c8109c474ff1de6ecc3dc6f6569d6dad9f33",
+      "sha256": "a2c2e2d7aaaf4a395da1d0b7da81943adf869e76c2ae835f67f67367a88d2a80",
+      "size": 21066,
+      "dependencies": [],
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-5ae2978570aabf0ebd24/AzerothNotes.zip"
+    },
+    {
+      "id": "bobber",
+      "name": "Bobber",
+      "category": "Professions",
+      "author": "Martin",
+      "version": "1.0.2",
+      "interfaces": [
+        16001
+      ],
+      "folders": [
+        "Bobber"
+      ],
+      "toc": "Bobber.toc",
+      "license": "MIT",
+      "licenseSha256": "695afab623fc23d689a27ffe553b4a26e012f8c397f130482e4f1534b937046b",
+      "licenseUrl": "https://github.com/marhag87/ForeverAddons/blob/fd10770648c28f8f035a51556e9c78cf101ddf9e/LICENSE",
+      "source": "https://github.com/marhag87/ForeverAddons/tree/fd10770648c28f8f035a51556e9c78cf101ddf9e",
+      "revision": "fd10770648c28f8f035a51556e9c78cf101ddf9e",
+      "sha256": "ea3b01898bfa050aecf0f35a19e8668f1da418b3f538ce8e5d2c77c399b5992c",
+      "size": 5347,
+      "dependencies": [],
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-5ae2978570aabf0ebd24/Bobber.zip"
+    },
+    {
+      "id": "buffreminder",
+      "name": "BuffReminder",
+      "category": "Combat & groups",
+      "author": "Charles Hood",
+      "version": "0.1.0",
+      "interfaces": [
+        16001
+      ],
+      "folders": [
+        "BuffReminder"
+      ],
+      "toc": "BuffReminder.toc",
+      "license": "MIT",
+      "licenseSha256": "20f8f429a5bdba518a92953b296b90023aff0e9c0f3e124640076ef1e0278699",
+      "licenseUrl": "https://github.com/charles-hood/wow-forever-addons/blob/f7654bd958a3df04a7f3320d108e2f8fe7218e9e/LICENSE",
+      "source": "https://github.com/charles-hood/wow-forever-addons/tree/f7654bd958a3df04a7f3320d108e2f8fe7218e9e",
+      "revision": "f7654bd958a3df04a7f3320d108e2f8fe7218e9e",
+      "sha256": "2583f5c50f51bd2e5b7112227cfc36b61e69a02c57f103dd37abbf2db2e79ac0",
+      "size": 6740,
+      "dependencies": [],
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-5ae2978570aabf0ebd24/BuffReminder.zip"
+    },
+    {
+      "id": "characterjournal",
+      "name": "CharacterJournal",
+      "category": "Interface",
+      "author": "Eric",
+      "version": "0.3.3",
+      "interfaces": [
+        16001
+      ],
+      "folders": [
+        "CharacterJournal"
+      ],
+      "toc": "CharacterJournal.toc",
+      "license": "MIT",
+      "licenseSha256": "7a768bd57e37b41e59c1941ab381bc879c8e8a1a57476428f77d7b3ab7fa62b0",
+      "licenseUrl": "https://github.com/ericosg/wow-forever-addons/blob/1d4e551707dc467d9bd70d680ed4c57a21cdf0b2/LICENSE",
+      "source": "https://github.com/ericosg/wow-forever-addons/tree/1d4e551707dc467d9bd70d680ed4c57a21cdf0b2",
+      "revision": "1d4e551707dc467d9bd70d680ed4c57a21cdf0b2",
+      "sha256": "6a123a44ad2205ac9963df308878fb9b6777436838812e42d4329b6638b1f12f",
+      "size": 38965,
+      "dependencies": [],
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-5ae2978570aabf0ebd24/CharacterJournal.zip"
+    },
+    {
+      "id": "craftglance",
+      "name": "CraftGlance",
+      "category": "Professions",
+      "author": "Birt-tirb",
+      "version": "0.5.0",
+      "interfaces": [
+        16001
+      ],
+      "folders": [
+        "CraftGlance"
+      ],
+      "toc": "CraftGlance_Camelot.toc",
+      "license": "MIT",
+      "licenseSha256": "2a6dd31c8bb24a0d2bc50564dc460ca94f86e7cb2cafa43050c828e3dc06b80f",
+      "licenseUrl": "https://github.com/Birt-tirb/CraftGlance/blob/08d2e58e2ef92c2e5593326956a7ba890a831789/LICENSE",
+      "source": "https://github.com/Birt-tirb/CraftGlance/tree/08d2e58e2ef92c2e5593326956a7ba890a831789",
+      "revision": "08d2e58e2ef92c2e5593326956a7ba890a831789",
+      "sha256": "a55a4ec2e60d984241691ff566f62cb45b793c6576ca81e7b6b7811a38430235",
+      "size": 13501,
+      "dependencies": [],
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-5ae2978570aabf0ebd24/CraftGlance.zip"
+    },
+    {
+      "id": "craftinginfo",
+      "name": "CraftingInfo",
+      "category": "Professions",
+      "author": "gotcha81",
+      "version": "0.10.0",
+      "interfaces": [
+        16001
+      ],
+      "folders": [
+        "CraftingInfo"
+      ],
+      "toc": "CraftingInfo.toc",
+      "license": "MIT",
+      "licenseSha256": "29ed12c8d1848aff4a6fe2e474567ba6671debd315b14d76f04e2437f3abd748",
+      "licenseUrl": "https://github.com/gotcha81/wow-forever/blob/145f3193ecdaf4f3727550b54ba69d797f323513/LICENSE",
+      "source": "https://github.com/gotcha81/wow-forever/tree/145f3193ecdaf4f3727550b54ba69d797f323513",
+      "revision": "145f3193ecdaf4f3727550b54ba69d797f323513",
+      "sha256": "2e1041748fa08aecaac60ae7c3927a409b8baab75d6fd9291f4b85286a166792",
+      "size": 57405,
+      "dependencies": [],
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-5ae2978570aabf0ebd24/CraftingInfo.zip"
+    },
+    {
+      "id": "crafttimers",
+      "name": "CraftTimers",
+      "category": "Professions",
+      "author": "Martin",
+      "version": "1.0.5",
+      "interfaces": [
+        16001
+      ],
+      "folders": [
+        "CraftTimers"
+      ],
+      "toc": "CraftTimers.toc",
+      "license": "MIT",
+      "licenseSha256": "695afab623fc23d689a27ffe553b4a26e012f8c397f130482e4f1534b937046b",
+      "licenseUrl": "https://github.com/marhag87/ForeverAddons/blob/fd10770648c28f8f035a51556e9c78cf101ddf9e/LICENSE",
+      "source": "https://github.com/marhag87/ForeverAddons/tree/fd10770648c28f8f035a51556e9c78cf101ddf9e",
+      "revision": "fd10770648c28f8f035a51556e9c78cf101ddf9e",
+      "sha256": "13e25e477c2b0c61ccac2c806985c9b58a0fb232a1c7560b6211e38c8884f22d",
+      "size": 10027,
+      "dependencies": [],
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-5ae2978570aabf0ebd24/CraftTimers.zip"
+    },
+    {
+      "id": "farmtracker",
+      "name": "FarmTracker",
+      "category": "Maps",
+      "author": "Kenny",
+      "version": "0.1.0",
+      "interfaces": [
+        16001
+      ],
+      "folders": [
+        "FarmTracker"
+      ],
+      "toc": "FarmTracker.toc",
+      "license": "MIT",
+      "licenseSha256": "2f017cd7a638b5972893ffc9b88d600e11789c24c16bb08d9d75638ab7c5c551",
+      "licenseUrl": "https://github.com/masterred92/wow-forever-addons/blob/7dcbf27ca05b4383c0264da75d75217ee496c916/LICENSE",
+      "source": "https://github.com/masterred92/wow-forever-addons/tree/7dcbf27ca05b4383c0264da75d75217ee496c916",
+      "revision": "7dcbf27ca05b4383c0264da75d75217ee496c916",
+      "sha256": "526cf9a568d413bd57453e8df32157ce3382dae574a7875c09ff3e89754dcc36",
+      "size": 12819,
+      "dependencies": [],
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-5ae2978570aabf0ebd24/FarmTracker.zip"
+    },
+    {
+      "id": "fishingpolealert",
+      "name": "FishingPoleAlert",
+      "category": "Professions",
+      "author": "andreg1",
+      "version": "1.0.0",
+      "interfaces": [
+        16001
+      ],
+      "folders": [
+        "FishingPoleAlert"
+      ],
+      "toc": "FishingPoleAlert.toc",
+      "license": "MIT",
+      "licenseSha256": "9dc3ca524bced97e831118c31d86081b6e3eae1cacb549bd7fa0476f31086497",
+      "licenseUrl": "https://github.com/andreg1/wow-forever-addons/blob/5b199c055a157c8429fa3dd2007df37b15e62c77/LICENSE",
+      "source": "https://github.com/andreg1/wow-forever-addons/tree/5b199c055a157c8429fa3dd2007df37b15e62c77",
+      "revision": "5b199c055a157c8429fa3dd2007df37b15e62c77",
+      "sha256": "e2e90a3f718fe3455d919aef0feb78db87da7ac31356d8a5c6e80cbe7e60bf5c",
+      "size": 5128,
+      "dependencies": [],
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-5ae2978570aabf0ebd24/FishingPoleAlert.zip"
+    },
+    {
+      "id": "forevererrorlog",
+      "name": "ForeverErrorLog",
+      "category": "Interface",
+      "author": "tuma",
+      "version": "0.5.1",
+      "interfaces": [
+        16001
+      ],
+      "folders": [
+        "ForeverErrorLog"
+      ],
+      "toc": "ForeverErrorLog.toc",
+      "license": "MIT",
+      "licenseSha256": "2783f69d52a7e7e0fa3580e39f23335f0dc74561b18b814fd7109f05cafb9819",
+      "licenseUrl": "https://github.com/sirTurbisCZ/wow-forever-addons/blob/45aea8c2f2924d5ed639e2de3da5c19a753b9205/LICENSE",
+      "source": "https://github.com/sirTurbisCZ/wow-forever-addons/tree/45aea8c2f2924d5ed639e2de3da5c19a753b9205",
+      "revision": "45aea8c2f2924d5ed639e2de3da5c19a753b9205",
+      "sha256": "772b600263dc0d078d67136107e70c2d010414f35efd4fe4318f9ac463317b65",
+      "size": 45866,
+      "dependencies": [],
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-5ae2978570aabf0ebd24/ForeverErrorLog.zip"
+    },
+    {
+      "id": "forevermapcommu",
+      "name": "ForeverMapCommu",
+      "category": "Maps",
+      "author": "Macmada",
+      "version": "1.1.1",
+      "interfaces": [
+        16001
+      ],
+      "folders": [
+        "ForeverMapCommu"
+      ],
+      "toc": "ForeverMapCommu.toc",
+      "license": "MIT",
+      "licenseSha256": "e73384eb5fccc8447397700db4ee8e43bf8f8e60fdf29b48250a1ddf4082c727",
+      "licenseUrl": "https://github.com/Macmada/forever-map-commu/blob/a4a48e9a15538cb0321e996d50db550c54212594/LICENSE",
+      "source": "https://github.com/Macmada/forever-map-commu/tree/a4a48e9a15538cb0321e996d50db550c54212594",
+      "revision": "a4a48e9a15538cb0321e996d50db550c54212594",
+      "sha256": "d4e3968ee1375a63a6b187ca7c909c5d948f4e3186633be360460a5cd9d9058b",
+      "size": 14111,
+      "dependencies": [],
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-5ae2978570aabf0ebd24/ForeverMapCommu.zip"
+    },
+    {
+      "id": "foreverquickdruid",
+      "name": "ForeverQuickDruid",
+      "category": "Combat & groups",
+      "author": "philippe-alfaiate",
+      "version": "0.1.1",
+      "interfaces": [
+        16001
+      ],
+      "folders": [
+        "ForeverQuickDruid"
+      ],
+      "toc": "ForeverQuickDruid.toc",
+      "license": "MIT",
+      "licenseSha256": "cdd39574ccd39ee875c021a14585520a6d4baff03a28a6a91c87af6ac7750535",
+      "licenseUrl": "https://github.com/philippe-alfaiate/ForeverQuickDruid/blob/94945de6f5eb7c2aa824e0f02f04f02fd53e39df/LICENSE",
+      "source": "https://github.com/philippe-alfaiate/ForeverQuickDruid/tree/94945de6f5eb7c2aa824e0f02f04f02fd53e39df",
+      "revision": "94945de6f5eb7c2aa824e0f02f04f02fd53e39df",
+      "sha256": "dec414ce964ebcb3876a7b0af7f5f881146377fde2c49dc15e34bff09a8109f5",
+      "size": 9464,
+      "dependencies": [],
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-5ae2978570aabf0ebd24/ForeverQuickDruid.zip"
+    },
+    {
+      "id": "foreverscribe",
+      "name": "ForeverScribe",
+      "category": "Interface",
+      "author": "Pierre Armanet",
+      "version": "1.5.0",
+      "interfaces": [
+        16001
+      ],
+      "folders": [
+        "ForeverScribe"
+      ],
+      "toc": "ForeverScribe.toc",
+      "license": "MIT",
+      "licenseSha256": "3a7bc349e5ad72b3e17787474cbf9134731f6b27f73b9dce9d9b6ecde4c1e3c2",
+      "licenseUrl": "https://github.com/ArmanetPierre/wow-forever-companion/blob/386088b91953328fa784f66ed34ba735e5935b21/LICENSE",
+      "source": "https://github.com/ArmanetPierre/wow-forever-companion/tree/386088b91953328fa784f66ed34ba735e5935b21",
+      "revision": "386088b91953328fa784f66ed34ba735e5935b21",
+      "sha256": "b4f4f636273acbbc16bf61ba088ee2348df151bb0730bbf943d50ef73032dd3e",
+      "size": 48124,
+      "dependencies": [],
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-5ae2978570aabf0ebd24/ForeverScribe.zip"
+    },
+    {
+      "id": "foreversleepingbag",
+      "name": "ForeverSleepingBag",
+      "category": "Quests & leveling",
+      "author": "andreg1",
+      "version": "1.0.0",
+      "interfaces": [
+        16001
+      ],
+      "folders": [
+        "ForeverSleepingBag"
+      ],
+      "toc": "ForeverSleepingBag.toc",
+      "license": "MIT",
+      "licenseSha256": "9dc3ca524bced97e831118c31d86081b6e3eae1cacb549bd7fa0476f31086497",
+      "licenseUrl": "https://github.com/andreg1/wow-forever-addons/blob/5b199c055a157c8429fa3dd2007df37b15e62c77/LICENSE",
+      "source": "https://github.com/andreg1/wow-forever-addons/tree/5b199c055a157c8429fa3dd2007df37b15e62c77",
+      "revision": "5b199c055a157c8429fa3dd2007df37b15e62c77",
+      "sha256": "a57a555759be0dd1aa8adbd45f27796dc864dbea05a3adda201172fc3d44c483",
+      "size": 5607,
+      "dependencies": [],
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-5ae2978570aabf0ebd24/ForeverSleepingBag.zip"
+    },
+    {
+      "id": "glimmer",
+      "name": "Glimmer",
+      "category": "Interface",
+      "author": "Martin",
+      "version": "1.0.1",
+      "interfaces": [
+        16001
+      ],
+      "folders": [
+        "Glimmer"
+      ],
+      "toc": "Glimmer.toc",
+      "license": "MIT",
+      "licenseSha256": "695afab623fc23d689a27ffe553b4a26e012f8c397f130482e4f1534b937046b",
+      "licenseUrl": "https://github.com/marhag87/ForeverAddons/blob/fd10770648c28f8f035a51556e9c78cf101ddf9e/LICENSE",
+      "source": "https://github.com/marhag87/ForeverAddons/tree/fd10770648c28f8f035a51556e9c78cf101ddf9e",
+      "revision": "fd10770648c28f8f035a51556e9c78cf101ddf9e",
+      "sha256": "4c368c938b8d6ed98bb0f5664d48cb48f20a08c9a6afc66b6419b3c0be256e8a",
+      "size": 6064,
+      "dependencies": [],
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-5ae2978570aabf0ebd24/Glimmer.zip"
+    },
+    {
+      "id": "hidechat",
+      "name": "HideChat",
+      "category": "Interface",
+      "author": "Pieter Beirnaert",
+      "version": "1.0.0",
+      "interfaces": [
+        16001
+      ],
+      "folders": [
+        "HideChat"
+      ],
+      "toc": "HideChat.toc",
+      "license": "MIT",
+      "licenseSha256": "2baa80e003960235d7de08a274845cd0e6e1b29bdbf0c8c8faf88227b8c75505",
+      "licenseUrl": "https://github.com/pieterbeirnaert/wow-hidechat/blob/15483ebc854339568e05343651b91b9fbaeaa186/LICENSE",
+      "source": "https://github.com/pieterbeirnaert/wow-hidechat/tree/15483ebc854339568e05343651b91b9fbaeaa186",
+      "revision": "15483ebc854339568e05343651b91b9fbaeaa186",
+      "sha256": "c1b718b3a67b6955e63e78d2114d9f1683af4f161b1e5ada8075498807915fe9",
+      "size": 4543,
+      "dependencies": [],
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-5ae2978570aabf0ebd24/HideChat.zip"
+    },
+    {
+      "id": "hidesomesurnames",
+      "name": "HideSomeSurnames",
+      "category": "Interface",
+      "author": "dilapper",
+      "version": "0.5.0",
+      "interfaces": [
+        16001
+      ],
+      "folders": [
+        "HideSomeSurnames"
+      ],
+      "toc": "HideSomeSurnames.toc",
+      "license": "MIT",
+      "licenseSha256": "8ae91a27cc6cab26dfb26aaa13b1c9f6c7761ac95dd0ae837979662ac0c7688b",
+      "licenseUrl": "https://github.com/dilapper/HideSomeSurnames/blob/b6fa2c2af9f9f09c573ae2fdf680cb0a8dbab3a0/LICENSE",
+      "source": "https://github.com/dilapper/HideSomeSurnames/tree/b6fa2c2af9f9f09c573ae2fdf680cb0a8dbab3a0",
+      "revision": "b6fa2c2af9f9f09c573ae2fdf680cb0a8dbab3a0",
+      "sha256": "a81ef4200c996592ba5811590e88b4ca2392b9e6b3564466328baf74994da6e1",
+      "size": 18238,
+      "dependencies": [],
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-5ae2978570aabf0ebd24/HideSomeSurnames.zip"
+    },
+    {
+      "id": "highestrankmacros",
+      "name": "HighestRankMacros",
+      "category": "Combat & groups",
+      "author": "andreg1",
+      "version": "1.0.0",
+      "interfaces": [
+        16001
+      ],
+      "folders": [
+        "HighestRankMacros"
+      ],
+      "toc": "HighestRankMacros.toc",
+      "license": "MIT",
+      "licenseSha256": "9dc3ca524bced97e831118c31d86081b6e3eae1cacb549bd7fa0476f31086497",
+      "licenseUrl": "https://github.com/andreg1/wow-forever-addons/blob/5b199c055a157c8429fa3dd2007df37b15e62c77/LICENSE",
+      "source": "https://github.com/andreg1/wow-forever-addons/tree/5b199c055a157c8429fa3dd2007df37b15e62c77",
+      "revision": "5b199c055a157c8429fa3dd2007df37b15e62c77",
+      "sha256": "bfe8448c7a20b22867b3466cf4c1e751b2e28a96b1ae053525dc120dc5650711",
+      "size": 5727,
+      "dependencies": [],
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-5ae2978570aabf0ebd24/HighestRankMacros.zip"
+    },
+    {
+      "id": "hovermenuforever",
+      "name": "HoverMenuForever",
+      "category": "Interface",
+      "author": "MisuWasTaken",
+      "version": "0.5.2",
+      "interfaces": [
+        16001
+      ],
+      "folders": [
+        "HoverMenuForever"
+      ],
+      "toc": "HoverMenuForever.toc",
+      "license": "MIT",
+      "licenseSha256": "23c8f571b09c39d6103ebb8d8c76889c3e161f3b5f8e65c5a49357fa76414d71",
+      "licenseUrl": "https://github.com/MisuWasTaken/HoverMenuForever/blob/275aa58841ed90215177dceccdb94153ab75f9ce/LICENSE",
+      "source": "https://github.com/MisuWasTaken/HoverMenuForever/tree/275aa58841ed90215177dceccdb94153ab75f9ce",
+      "revision": "275aa58841ed90215177dceccdb94153ab75f9ce",
+      "sha256": "4d8dc56581104481a9041ac3c3e934016b76d44b2252f221032369440a6d94d2",
+      "size": 5356,
+      "dependencies": [],
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-5ae2978570aabf0ebd24/HoverMenuForever.zip"
+    },
+    {
+      "id": "hunterhud",
+      "name": "HunterHUD",
+      "category": "Combat & groups",
+      "author": "Charles Hood",
+      "version": "0.1.0",
+      "interfaces": [
+        16001
+      ],
+      "folders": [
+        "HunterHUD"
+      ],
+      "toc": "HunterHUD.toc",
+      "license": "MIT",
+      "licenseSha256": "20f8f429a5bdba518a92953b296b90023aff0e9c0f3e124640076ef1e0278699",
+      "licenseUrl": "https://github.com/charles-hood/wow-forever-addons/blob/f7654bd958a3df04a7f3320d108e2f8fe7218e9e/LICENSE",
+      "source": "https://github.com/charles-hood/wow-forever-addons/tree/f7654bd958a3df04a7f3320d108e2f8fe7218e9e",
+      "revision": "f7654bd958a3df04a7f3320d108e2f8fe7218e9e",
+      "sha256": "105cc148fe27dc4a7fde69e204b5bde0160b8da5369e345d5e1e458c4ec6b48b",
+      "size": 5277,
+      "dependencies": [],
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-5ae2978570aabf0ebd24/HunterHUD.zip"
+    },
+    {
+      "id": "iconsearchbar",
+      "name": "IconSearchBar",
+      "category": "Interface",
+      "author": "doctor-paxmor",
+      "version": "1.0.0",
+      "interfaces": [
+        16001
+      ],
+      "folders": [
+        "IconSearchBar"
+      ],
+      "toc": "IconSearchBar.toc",
+      "license": "MIT",
+      "licenseSha256": "d83ee19daf9d37c9a119e71066c9ca179177ad921b703e8170687ce8b164d2ce",
+      "licenseUrl": "https://github.com/doctor-paxmor/icon-search-bar/blob/e0516879b4b61a793a1ff3b616c1baa9d8f4f0a3/LICENSE",
+      "source": "https://github.com/doctor-paxmor/icon-search-bar/tree/e0516879b4b61a793a1ff3b616c1baa9d8f4f0a3",
+      "revision": "e0516879b4b61a793a1ff3b616c1baa9d8f4f0a3",
+      "sha256": "fcdb2f027834d35c9ad1f70c14d096e78ea36819721f02e1a53a62e7e5161172",
+      "size": 446857,
+      "dependencies": [],
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-5ae2978570aabf0ebd24/IconSearchBar.zip"
+    },
+    {
+      "id": "journeyforever",
+      "name": "JourneyForever",
+      "category": "Quests & leveling",
+      "author": "anom0ly",
+      "version": "1.3.2",
+      "interfaces": [
+        16001
+      ],
+      "folders": [
+        "JourneyForever"
+      ],
+      "toc": "JourneyForever.toc",
+      "license": "MIT",
+      "licenseSha256": "ddf9505fa0205fdeb9d359952dac2c15c85fed4ad9630be49a861663cbbded40",
+      "licenseUrl": "https://github.com/anom0ly/Journey-forever/blob/59c7219ab474f684dd0faadb35cc9ac5238036ad/LICENSE",
+      "source": "https://github.com/anom0ly/Journey-forever/tree/59c7219ab474f684dd0faadb35cc9ac5238036ad",
+      "revision": "59c7219ab474f684dd0faadb35cc9ac5238036ad",
+      "sha256": "c1f494f53ebbdbcba687564001b3934d7104b54d67c22be857f7a2cce8bfbac1",
+      "size": 21898,
+      "dependencies": [],
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-5ae2978570aabf0ebd24/JourneyForever.zip"
+    },
+    {
+      "id": "korwenplus",
+      "name": "KorwenPlus",
+      "category": "Interface",
+      "author": "Korwen",
+      "version": "0.1.0",
+      "interfaces": [
+        16001
+      ],
+      "folders": [
+        "KorwenPlus"
+      ],
+      "toc": "KorwenPlus.toc",
+      "license": "MIT",
+      "licenseSha256": "27bd8397bf5cfaf35c6b951b869a26fb8d24b900fe587608d9376c3142531f4a",
+      "licenseUrl": "https://github.com/arawnik/korwen-plus/blob/9fa0cb50bb3dc9206cea9653a6de60930a80dce1/LICENSE",
+      "source": "https://github.com/arawnik/korwen-plus/tree/9fa0cb50bb3dc9206cea9653a6de60930a80dce1",
+      "revision": "9fa0cb50bb3dc9206cea9653a6de60930a80dce1",
+      "sha256": "c0441e4a3a79d034359f02206b2d26341dd2c72c5f2dc26b826086b8484cfa21",
+      "size": 12235,
+      "dependencies": [],
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-5ae2978570aabf0ebd24/KorwenPlus.zip"
+    },
+    {
+      "id": "leveladvisor",
+      "name": "LevelAdvisor",
+      "category": "Quests & leveling",
+      "author": "Charles Hood",
+      "version": "0.4.0",
+      "interfaces": [
+        16001
+      ],
+      "folders": [
+        "LevelAdvisor"
+      ],
+      "toc": "LevelAdvisor.toc",
+      "license": "MIT",
+      "licenseSha256": "20f8f429a5bdba518a92953b296b90023aff0e9c0f3e124640076ef1e0278699",
+      "licenseUrl": "https://github.com/charles-hood/wow-forever-addons/blob/f7654bd958a3df04a7f3320d108e2f8fe7218e9e/LICENSE",
+      "source": "https://github.com/charles-hood/wow-forever-addons/tree/f7654bd958a3df04a7f3320d108e2f8fe7218e9e",
+      "revision": "f7654bd958a3df04a7f3320d108e2f8fe7218e9e",
+      "sha256": "8f7a379fbc774bef6ac353854e329bead6b4d791a9491f0fc9ecd7dcec6b0ffc",
+      "size": 40592,
+      "dependencies": [],
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-5ae2978570aabf0ebd24/LevelAdvisor.zip"
+    },
+    {
+      "id": "lfgrolefilter",
+      "name": "LFGRoleFilter",
+      "category": "Combat & groups",
+      "author": "andreg1",
+      "version": "1.0.0",
+      "interfaces": [
+        16001
+      ],
+      "folders": [
+        "LFGRoleFilter"
+      ],
+      "toc": "LFGRoleFilter.toc",
+      "license": "MIT",
+      "licenseSha256": "9dc3ca524bced97e831118c31d86081b6e3eae1cacb549bd7fa0476f31086497",
+      "licenseUrl": "https://github.com/andreg1/wow-forever-addons/blob/5b199c055a157c8429fa3dd2007df37b15e62c77/LICENSE",
+      "source": "https://github.com/andreg1/wow-forever-addons/tree/5b199c055a157c8429fa3dd2007df37b15e62c77",
+      "revision": "5b199c055a157c8429fa3dd2007df37b15e62c77",
+      "sha256": "ef74a61e3eb3d719f3ec724ee2612580b10c117320b07b3f52c07e8eb15c9b99",
+      "size": 10338,
+      "dependencies": [],
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-5ae2978570aabf0ebd24/LFGRoleFilter.zip"
+    },
+    {
+      "id": "mapruler",
+      "name": "MapRuler",
+      "category": "Maps",
+      "author": "Map Ruler",
+      "version": "1.3.0",
+      "interfaces": [
+        16001
+      ],
+      "folders": [
+        "MapRuler"
+      ],
+      "toc": "MapRuler.toc",
+      "license": "MIT",
+      "licenseSha256": "19ecb6da69d12239ff83493e1e617569beddfff41077d41ca8cbac024e6123e9",
+      "licenseUrl": "https://github.com/Maels34/Maels-Nikita-Wow-Forever/blob/8d1d331d3021e50d1169614cb2f61571db51bb2c/LICENSE",
+      "source": "https://github.com/Maels34/Maels-Nikita-Wow-Forever/tree/8d1d331d3021e50d1169614cb2f61571db51bb2c",
+      "revision": "8d1d331d3021e50d1169614cb2f61571db51bb2c",
+      "sha256": "ce0386ce63975c2ef8b0c5c7630ec945b2252318f569113c7eeafdcf28e4eb70",
+      "size": 14861,
+      "dependencies": [],
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-5ae2978570aabf0ebd24/MapRuler.zip"
+    },
+    {
+      "id": "mattooltip",
+      "name": "MatTooltip",
+      "category": "Professions",
+      "author": "Kenny",
+      "version": "0.2.0",
+      "interfaces": [
+        16001
+      ],
+      "folders": [
+        "MatTooltip"
+      ],
+      "toc": "MatTooltip.toc",
+      "license": "MIT",
+      "licenseSha256": "2f017cd7a638b5972893ffc9b88d600e11789c24c16bb08d9d75638ab7c5c551",
+      "licenseUrl": "https://github.com/masterred92/wow-forever-addons/blob/7dcbf27ca05b4383c0264da75d75217ee496c916/LICENSE",
+      "source": "https://github.com/masterred92/wow-forever-addons/tree/7dcbf27ca05b4383c0264da75d75217ee496c916",
+      "revision": "7dcbf27ca05b4383c0264da75d75217ee496c916",
+      "sha256": "fe9fa6f0d34c32cd7fa968ade5075079d31b3f2d385083ba8ba8bfcf73a53174",
+      "size": 11468,
+      "dependencies": [],
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-5ae2978570aabf0ebd24/MatTooltip.zip"
+    },
+    {
+      "id": "mehlobags",
+      "name": "MehloBags",
+      "category": "Gear & bags",
+      "author": "Mehl",
+      "version": "0.4.2",
+      "interfaces": [
+        16001
+      ],
+      "folders": [
+        "MehloBags"
+      ],
+      "toc": "MehloBags.toc",
+      "license": "MIT",
+      "licenseSha256": "7ed888a4e496b94a48da0b7ff42caf85af5ae1924ae77fcb40736e99cc2f247f",
+      "licenseUrl": "https://github.com/ildan-ai/wow-forever/blob/e03b4ce499e780d616baac9fe1a2c8e817c3e5eb/LICENSE",
+      "source": "https://github.com/ildan-ai/wow-forever/tree/e03b4ce499e780d616baac9fe1a2c8e817c3e5eb",
+      "revision": "e03b4ce499e780d616baac9fe1a2c8e817c3e5eb",
+      "sha256": "71ca8b3aa184a2f1ca1f628c9031abce73afbcf94a74d51aa60344e5eb10428a",
+      "size": 54140,
+      "dependencies": [],
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-5ae2978570aabf0ebd24/MehloBags.zip"
+    },
+    {
+      "id": "mehlogear",
+      "name": "MehloGear",
+      "category": "Gear & bags",
+      "author": "Mehl",
+      "version": "0.4.0",
+      "interfaces": [
+        16001
+      ],
+      "folders": [
+        "MehloGear"
+      ],
+      "toc": "MehloGear.toc",
+      "license": "MIT",
+      "licenseSha256": "7ed888a4e496b94a48da0b7ff42caf85af5ae1924ae77fcb40736e99cc2f247f",
+      "licenseUrl": "https://github.com/ildan-ai/wow-forever/blob/e03b4ce499e780d616baac9fe1a2c8e817c3e5eb/LICENSE",
+      "source": "https://github.com/ildan-ai/wow-forever/tree/e03b4ce499e780d616baac9fe1a2c8e817c3e5eb",
+      "revision": "e03b4ce499e780d616baac9fe1a2c8e817c3e5eb",
+      "sha256": "6d33f4be32a3b768903514d2be033c34dcb320ffd3f0b6ddf6ffeae38379bcb6",
+      "size": 48732,
+      "dependencies": [],
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-5ae2978570aabf0ebd24/MehloGear.zip"
+    },
+    {
+      "id": "mehlomarket",
+      "name": "MehloMarket",
+      "category": "Economy",
+      "author": "Mehl",
+      "version": "0.4.1",
+      "interfaces": [
+        16001
+      ],
+      "folders": [
+        "MehloMarket"
+      ],
+      "toc": "MehloMarket.toc",
+      "license": "MIT",
+      "licenseSha256": "7ed888a4e496b94a48da0b7ff42caf85af5ae1924ae77fcb40736e99cc2f247f",
+      "licenseUrl": "https://github.com/ildan-ai/wow-forever/blob/e03b4ce499e780d616baac9fe1a2c8e817c3e5eb/LICENSE",
+      "source": "https://github.com/ildan-ai/wow-forever/tree/e03b4ce499e780d616baac9fe1a2c8e817c3e5eb",
+      "revision": "e03b4ce499e780d616baac9fe1a2c8e817c3e5eb",
+      "sha256": "3001e3c21b7eef1f928b766e7c46d29950d803942c1a845ce8ca406b12f2ff59",
+      "size": 39830,
+      "dependencies": [],
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-5ae2978570aabf0ebd24/MehloMarket.zip"
+    },
+    {
+      "id": "mehloquests",
+      "name": "MehloQuests",
+      "category": "Quests & leveling",
+      "author": "Mehl",
+      "version": "0.2.1",
+      "interfaces": [
+        16001
+      ],
+      "folders": [
+        "MehloQuests"
+      ],
+      "toc": "MehloQuests.toc",
+      "license": "MIT",
+      "licenseSha256": "7ed888a4e496b94a48da0b7ff42caf85af5ae1924ae77fcb40736e99cc2f247f",
+      "licenseUrl": "https://github.com/ildan-ai/wow-forever/blob/e03b4ce499e780d616baac9fe1a2c8e817c3e5eb/LICENSE",
+      "source": "https://github.com/ildan-ai/wow-forever/tree/e03b4ce499e780d616baac9fe1a2c8e817c3e5eb",
+      "revision": "e03b4ce499e780d616baac9fe1a2c8e817c3e5eb",
+      "sha256": "05af142dd74e19a938de0b71e2835318cb7730db4f1c3598fe3468e0335a864d",
+      "size": 11648,
+      "dependencies": [],
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-5ae2978570aabf0ebd24/MehloQuests.zip"
+    },
+    {
+      "id": "mehloskills",
+      "name": "MehloSkills",
+      "category": "Professions",
+      "author": "Mehl",
+      "version": "0.5.1",
+      "interfaces": [
+        16001
+      ],
+      "folders": [
+        "MehloSkills"
+      ],
+      "toc": "MehloSkills.toc",
+      "license": "MIT",
+      "licenseSha256": "7ed888a4e496b94a48da0b7ff42caf85af5ae1924ae77fcb40736e99cc2f247f",
+      "licenseUrl": "https://github.com/ildan-ai/wow-forever/blob/e03b4ce499e780d616baac9fe1a2c8e817c3e5eb/LICENSE",
+      "source": "https://github.com/ildan-ai/wow-forever/tree/e03b4ce499e780d616baac9fe1a2c8e817c3e5eb",
+      "revision": "e03b4ce499e780d616baac9fe1a2c8e817c3e5eb",
+      "sha256": "7cf5802ea74be5080bcd277bfe712a85917c8abfa92121655355f68d16ecc283",
+      "size": 61699,
+      "dependencies": [],
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-5ae2978570aabf0ebd24/MehloSkills.zip"
+    },
+    {
+      "id": "meiodps",
+      "name": "MeioDPS",
+      "category": "Combat & groups",
+      "author": "MeioNeiz",
+      "version": "1.4.0",
+      "interfaces": [
+        16001
+      ],
+      "folders": [
+        "MeioDPS"
+      ],
+      "toc": "MeioDPS.toc",
+      "license": "MIT",
+      "licenseSha256": "e91522d7d61173d0204f8a61f508d461cb1134badbe8d3827c5569365f39f0d4",
+      "licenseUrl": "https://github.com/MeioNeiz/MeioDPS/blob/3d200d16622f14a0d22f6f9d6dd7ed038cf98740/LICENSE",
+      "source": "https://github.com/MeioNeiz/MeioDPS/tree/3d200d16622f14a0d22f6f9d6dd7ed038cf98740",
+      "revision": "3d200d16622f14a0d22f6f9d6dd7ed038cf98740",
+      "sha256": "4145a207d6a249753523342e439e6622578066ce5291e623f3c7c74d00b01ced",
+      "size": 48923,
+      "dependencies": [],
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-5ae2978570aabf0ebd24/MeioDPS.zip"
+    },
+    {
+      "id": "meionextstop",
+      "name": "MeioNextStop",
+      "category": "Quests & leveling",
+      "author": "MeioNeiz",
+      "version": "2.1.0",
+      "interfaces": [
+        16001
+      ],
+      "folders": [
+        "MeioNextStop"
+      ],
+      "toc": "MeioNextStop.toc",
+      "license": "MIT",
+      "licenseSha256": "e91522d7d61173d0204f8a61f508d461cb1134badbe8d3827c5569365f39f0d4",
+      "licenseUrl": "https://github.com/MeioNeiz/MeioNextStop/blob/7b6347ef601d198e354b3aa4451653e4a3901247/LICENSE",
+      "source": "https://github.com/MeioNeiz/MeioNextStop/tree/7b6347ef601d198e354b3aa4451653e4a3901247",
+      "revision": "7b6347ef601d198e354b3aa4451653e4a3901247",
+      "sha256": "80e6ede3d7e43bc226c052141c5043dc4494d72841f0cc8697f5e68414e21b5c",
+      "size": 7297,
+      "dependencies": [],
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-5ae2978570aabf0ebd24/MeioNextStop.zip"
+    },
+    {
+      "id": "muster",
+      "name": "Muster",
+      "category": "Combat & groups",
+      "author": "Muster contributors",
+      "version": "0.1.0",
+      "interfaces": [
+        16001
+      ],
+      "folders": [
+        "Muster"
+      ],
+      "toc": "Muster.toc",
+      "license": "MIT",
+      "licenseSha256": "24a63cdc3f6a940dc5fbde09b4fe5a3cd36e48948844de5873cc40d6c875025d",
+      "licenseUrl": "https://github.com/Ringpro/wow-forever-party-planner/blob/53a876628c3ab21167612eb1a97e88d80f7ea6c6/LICENSE",
+      "source": "https://github.com/Ringpro/wow-forever-party-planner/tree/53a876628c3ab21167612eb1a97e88d80f7ea6c6",
+      "revision": "53a876628c3ab21167612eb1a97e88d80f7ea6c6",
+      "sha256": "067ce0281df039a6277aa42b54414f11389fc399549df5f403609a9f9989f6a4",
+      "size": 5795,
+      "dependencies": [],
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-5ae2978570aabf0ebd24/Muster.zip"
+    },
+    {
+      "id": "navtokdiscord",
+      "name": "NavtokDiscord",
+      "category": "Interface",
+      "author": "NAVTOK",
+      "version": "1.1.0",
+      "interfaces": [
+        16001
+      ],
+      "folders": [
+        "NavtokDiscord"
+      ],
+      "toc": "NavtokDiscord.toc",
+      "license": "MIT",
+      "licenseSha256": "4ec6fc66dea29dce6b65c7ce20aa15e7c0ab06784e45c18e245e82bc7a2c35f8",
+      "licenseUrl": "https://github.com/vebbbbb/addon-discord/blob/003f01bdecabd8e7af1b1a44fee40e627fa65476/LICENSE",
+      "source": "https://github.com/vebbbbb/addon-discord/tree/003f01bdecabd8e7af1b1a44fee40e627fa65476",
+      "revision": "003f01bdecabd8e7af1b1a44fee40e627fa65476",
+      "sha256": "f8351087f4c4745328241e7c10a3053d1d807a60d4e15de21a5449bfc1a62009",
+      "size": 80183,
+      "dependencies": [],
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-5ae2978570aabf0ebd24/NavtokDiscord.zip"
+    },
+    {
+      "id": "numberfields",
+      "name": "NumberFields",
+      "category": "Interface",
+      "author": "doctor-paxmor",
+      "version": "1.0.0",
+      "interfaces": [
+        16001
+      ],
+      "folders": [
+        "NumberFields"
+      ],
+      "toc": "NumberFields.toc",
+      "license": "MIT",
+      "licenseSha256": "d83ee19daf9d37c9a119e71066c9ca179177ad921b703e8170687ce8b164d2ce",
+      "licenseUrl": "https://github.com/doctor-paxmor/number-fields/blob/000fa87f8fd67bfb85cb45dcb5370b76886d0017/LICENSE",
+      "source": "https://github.com/doctor-paxmor/number-fields/tree/000fa87f8fd67bfb85cb45dcb5370b76886d0017",
+      "revision": "000fa87f8fd67bfb85cb45dcb5370b76886d0017",
+      "sha256": "38e8fe9c94a204f5d06e63ff75d8a80cbacee76efc75c60aba270f8272f77a1d",
+      "size": 3161,
+      "dependencies": [],
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-5ae2978570aabf0ebd24/NumberFields.zip"
+    },
+    {
+      "id": "plateband",
+      "name": "Plateband",
+      "category": "Combat & groups",
+      "author": "tuma",
+      "version": "0.10.2",
+      "interfaces": [
+        16001
+      ],
+      "folders": [
+        "Plateband"
+      ],
+      "toc": "Plateband.toc",
+      "license": "MIT",
+      "licenseSha256": "2783f69d52a7e7e0fa3580e39f23335f0dc74561b18b814fd7109f05cafb9819",
+      "licenseUrl": "https://github.com/sirTurbisCZ/wow-forever-addons/blob/45aea8c2f2924d5ed639e2de3da5c19a753b9205/LICENSE",
+      "source": "https://github.com/sirTurbisCZ/wow-forever-addons/tree/45aea8c2f2924d5ed639e2de3da5c19a753b9205",
+      "revision": "45aea8c2f2924d5ed639e2de3da5c19a753b9205",
+      "sha256": "89830d9dd9c017fd78d7d0db9837eef4c988d9bfe38ce4418c432013c578289b",
+      "size": 114766,
+      "dependencies": [],
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-5ae2978570aabf0ebd24/Plateband.zip"
+    },
+    {
+      "id": "playermarks",
+      "name": "PlayerMarks",
+      "category": "Interface",
+      "author": "Dobromir",
+      "version": "1.0",
+      "interfaces": [
+        16001
+      ],
+      "folders": [
+        "PlayerMarks"
+      ],
+      "toc": "PlayerMarks.toc",
+      "license": "MIT",
+      "licenseSha256": "f87408791842db8617e466d9a2dd24a17219bf4f683cc7666e61c3b0330823c7",
+      "licenseUrl": "https://github.com/Panglot/GrudgeNote/blob/33f32e4667eb1feaaa6d18671465b5f391f9e89c/LICENSE",
+      "source": "https://github.com/Panglot/GrudgeNote/tree/33f32e4667eb1feaaa6d18671465b5f391f9e89c",
+      "revision": "33f32e4667eb1feaaa6d18671465b5f391f9e89c",
+      "sha256": "f67f4fe74e138758ab714c9906d9156903aff66337237f7053e23bc85913d946",
+      "size": 1475,
+      "dependencies": [],
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-5ae2978570aabf0ebd24/PlayerMarks.zip"
+    },
+    {
+      "id": "pricelog",
+      "name": "PriceLog",
+      "category": "Economy",
+      "author": "Kenny",
+      "version": "0.1.0",
+      "interfaces": [
+        16001
+      ],
+      "folders": [
+        "PriceLog"
+      ],
+      "toc": "PriceLog.toc",
+      "license": "MIT",
+      "licenseSha256": "2f017cd7a638b5972893ffc9b88d600e11789c24c16bb08d9d75638ab7c5c551",
+      "licenseUrl": "https://github.com/masterred92/wow-forever-addons/blob/7dcbf27ca05b4383c0264da75d75217ee496c916/LICENSE",
+      "source": "https://github.com/masterred92/wow-forever-addons/tree/7dcbf27ca05b4383c0264da75d75217ee496c916",
+      "revision": "7dcbf27ca05b4383c0264da75d75217ee496c916",
+      "sha256": "fd18b2f59789f9de54dea2d1991343b718a1da594b9beb34de6f96af37cc6b6d",
+      "size": 12645,
+      "dependencies": [],
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-5ae2978570aabf0ebd24/PriceLog.zip"
+    },
+    {
+      "id": "professionplanner",
+      "name": "ProfessionPlanner",
+      "category": "Professions",
+      "author": "copsahlcoder",
+      "version": "0.2.0",
+      "interfaces": [
+        16001
+      ],
+      "folders": [
+        "ProfessionPlanner"
+      ],
+      "toc": "ProfessionPlanner.toc",
+      "license": "MIT",
+      "licenseSha256": "1b77ca3dc1a6221b0f822b6fc45cde46fcdeb3fcd96805f620f47cf13014524e",
+      "licenseUrl": "https://github.com/copsahlcoder/GatherForProfessions/blob/f052c7d34e844fca76d40871a1af5686656aadbb/LICENSE",
+      "source": "https://github.com/copsahlcoder/GatherForProfessions/tree/f052c7d34e844fca76d40871a1af5686656aadbb",
+      "revision": "f052c7d34e844fca76d40871a1af5686656aadbb",
+      "sha256": "e3a0801050df6e9a9ae3d829350b0f01582df23bc3552d4ef8f9ba7e0861badd",
+      "size": 59043,
+      "dependencies": [],
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-5ae2978570aabf0ebd24/ProfessionPlanner.zip"
+    },
+    {
+      "id": "questxppercent",
+      "name": "QuestXPPercent",
+      "category": "Quests & leveling",
+      "author": "jeux3",
+      "version": "1.4.0",
+      "interfaces": [
+        16001
+      ],
+      "folders": [
+        "QuestXPPercent"
+      ],
+      "toc": "QuestXPPercent.toc",
+      "license": "MIT",
+      "licenseSha256": "19ecb6da69d12239ff83493e1e617569beddfff41077d41ca8cbac024e6123e9",
+      "licenseUrl": "https://github.com/Maels34/Maels-Nikita-Wow-Forever/blob/8d1d331d3021e50d1169614cb2f61571db51bb2c/LICENSE",
+      "source": "https://github.com/Maels34/Maels-Nikita-Wow-Forever/tree/8d1d331d3021e50d1169614cb2f61571db51bb2c",
+      "revision": "8d1d331d3021e50d1169614cb2f61571db51bb2c",
+      "sha256": "0779fc3985a24e38c5cf8d00cbba5458e2e8ccea22de28826e8fb4aa01ff3a8f",
+      "size": 12874,
+      "dependencies": [],
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-5ae2978570aabf0ebd24/QuestXPPercent.zip"
+    },
+    {
+      "id": "simsarforever",
+      "name": "SimsarForever",
+      "category": "Economy",
+      "author": "Berke",
+      "version": "0.2.0",
+      "interfaces": [
+        16001
+      ],
+      "folders": [
+        "SimsarForever"
+      ],
+      "toc": "SimsarForever.toc",
+      "license": "MIT",
+      "licenseSha256": "c31cda1aed23393ac88d35dc02f83a785be1ea94a738c91dee96e1ad8cb34c8f",
+      "licenseUrl": "https://github.com/berkecuhadar/simsar-forever/blob/10fc67716276e8a4c618d30cf50e2328bc5cd4bb/LICENSE",
+      "source": "https://github.com/berkecuhadar/simsar-forever/tree/10fc67716276e8a4c618d30cf50e2328bc5cd4bb",
+      "revision": "10fc67716276e8a4c618d30cf50e2328bc5cd4bb",
+      "sha256": "cb0b7c46913d9819b61f2a57f039c48e7b47748c2ba6798ab927e9fe72f26048",
+      "size": 14330,
+      "dependencies": [],
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-5ae2978570aabf0ebd24/SimsarForever.zip"
+    },
+    {
+      "id": "soggyanvil",
+      "name": "SoggyAnvil",
+      "category": "Professions",
+      "author": "Murloc Bath Water",
+      "version": "1.10.1",
+      "interfaces": [
+        16001
+      ],
+      "folders": [
+        "SoggyAnvil"
+      ],
+      "toc": "SoggyAnvil.toc",
+      "license": "MIT",
+      "licenseSha256": "f53d798fb04e5746a95d7e840818d67d76480ee0168981d11f96875b095d20fd",
+      "licenseUrl": "https://github.com/Gomezplay/soggy-anvil/blob/e8b38369fa756bf33dea8609ad0e04cb6091ebba/LICENSE",
+      "source": "https://github.com/Gomezplay/soggy-anvil/tree/e8b38369fa756bf33dea8609ad0e04cb6091ebba",
+      "revision": "e8b38369fa756bf33dea8609ad0e04cb6091ebba",
+      "sha256": "1589e0a761d2802df1b0e52b6863399c33ee7119a979373e07fe774970f2a51f",
+      "size": 81299,
+      "dependencies": [],
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-5ae2978570aabf0ebd24/SoggyAnvil.zip"
+    },
+    {
+      "id": "specgearswap",
+      "name": "SpecGearSwap",
+      "category": "Gear & bags",
+      "author": "andreg1",
+      "version": "1.0.0",
+      "interfaces": [
+        16001
+      ],
+      "folders": [
+        "SpecGearSwap"
+      ],
+      "toc": "SpecGearSwap.toc",
+      "license": "MIT",
+      "licenseSha256": "9dc3ca524bced97e831118c31d86081b6e3eae1cacb549bd7fa0476f31086497",
+      "licenseUrl": "https://github.com/andreg1/wow-forever-addons/blob/5b199c055a157c8429fa3dd2007df37b15e62c77/LICENSE",
+      "source": "https://github.com/andreg1/wow-forever-addons/tree/5b199c055a157c8429fa3dd2007df37b15e62c77",
+      "revision": "5b199c055a157c8429fa3dd2007df37b15e62c77",
+      "sha256": "daea585f2b26d8d39daf50ebb9f5f57c528337ec4af84e9167cbb2f3155182b2",
+      "size": 9496,
+      "dependencies": [],
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-5ae2978570aabf0ebd24/SpecGearSwap.zip"
+    },
+    {
+      "id": "talentpath",
+      "name": "TalentPath",
+      "category": "Quests & leveling",
+      "author": "Martin",
+      "version": "1.0.1",
+      "interfaces": [
+        16001
+      ],
+      "folders": [
+        "TalentPath"
+      ],
+      "toc": "TalentPath.toc",
+      "license": "MIT",
+      "licenseSha256": "695afab623fc23d689a27ffe553b4a26e012f8c397f130482e4f1534b937046b",
+      "licenseUrl": "https://github.com/marhag87/ForeverAddons/blob/fd10770648c28f8f035a51556e9c78cf101ddf9e/LICENSE",
+      "source": "https://github.com/marhag87/ForeverAddons/tree/fd10770648c28f8f035a51556e9c78cf101ddf9e",
+      "revision": "fd10770648c28f8f035a51556e9c78cf101ddf9e",
+      "sha256": "5a336d6e1559b10a84be4bf87e9cf6e3dd8cf075069bbd37432e20e615d89102",
+      "size": 7789,
+      "dependencies": [],
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-5ae2978570aabf0ebd24/TalentPath.zip"
+    },
+    {
+      "id": "tandem",
+      "name": "Tandem",
+      "category": "Interface",
+      "author": "Martin",
+      "version": "1.1.0",
+      "interfaces": [
+        16001
+      ],
+      "folders": [
+        "Tandem"
+      ],
+      "toc": "Tandem.toc",
+      "license": "MIT",
+      "licenseSha256": "695afab623fc23d689a27ffe553b4a26e012f8c397f130482e4f1534b937046b",
+      "licenseUrl": "https://github.com/marhag87/ForeverAddons/blob/fd10770648c28f8f035a51556e9c78cf101ddf9e/LICENSE",
+      "source": "https://github.com/marhag87/ForeverAddons/tree/fd10770648c28f8f035a51556e9c78cf101ddf9e",
+      "revision": "fd10770648c28f8f035a51556e9c78cf101ddf9e",
+      "sha256": "9c5907c30201c96d5106585023431a8b9d30648370e3f2b91a1162bafeb18df0",
+      "size": 14450,
+      "dependencies": [],
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-5ae2978570aabf0ebd24/Tandem.zip"
+    },
+    {
+      "id": "trinketqueue",
+      "name": "TrinketQueue",
+      "category": "Gear & bags",
+      "author": "Martin",
+      "version": "1.2",
+      "interfaces": [
+        16001
+      ],
+      "folders": [
+        "TrinketQueue"
+      ],
+      "toc": "TrinketQueue.toc",
+      "license": "MIT",
+      "licenseSha256": "695afab623fc23d689a27ffe553b4a26e012f8c397f130482e4f1534b937046b",
+      "licenseUrl": "https://github.com/marhag87/ForeverAddons/blob/fd10770648c28f8f035a51556e9c78cf101ddf9e/LICENSE",
+      "source": "https://github.com/marhag87/ForeverAddons/tree/fd10770648c28f8f035a51556e9c78cf101ddf9e",
+      "revision": "fd10770648c28f8f035a51556e9c78cf101ddf9e",
+      "sha256": "b3bc38f78411684db141de03f6f6873639433e2b2a821bc1134b93e9c1f00773",
+      "size": 9123,
+      "dependencies": [],
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-5ae2978570aabf0ebd24/TrinketQueue.zip"
+    },
+    {
+      "id": "trueuihide",
+      "name": "TrueUIhide",
+      "category": "Interface",
+      "author": "Scatenix",
+      "version": "v0.9.2",
+      "interfaces": [
+        16001
+      ],
+      "folders": [
+        "TrueUIhide"
+      ],
+      "toc": "TrueUIhide.toc",
+      "license": "MIT",
+      "licenseSha256": "35446a4793ae1083d91d5b40ffa41d1ef3b29628aad658e5b96f02e62abcb84d",
+      "licenseUrl": "https://github.com/Scatenix/WoW-True-UI-hide/blob/35f6ca98a357a4f643bd65ad9da623a3b5f36778/LICENSE",
+      "source": "https://github.com/Scatenix/WoW-True-UI-hide/tree/35f6ca98a357a4f643bd65ad9da623a3b5f36778",
+      "revision": "35f6ca98a357a4f643bd65ad9da623a3b5f36778",
+      "sha256": "65771b9f6a1fc5fd1e5e07ef8b50e1a009225a47df85cc8f73f7cf83e7645368",
+      "size": 41473,
+      "dependencies": [],
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-5ae2978570aabf0ebd24/TrueUIhide.zip"
+    },
+    {
+      "id": "upkeep",
+      "name": "Upkeep",
+      "category": "Combat & groups",
+      "author": "Martin",
+      "version": "2.24",
+      "interfaces": [
+        16001
+      ],
+      "folders": [
+        "Upkeep"
+      ],
+      "toc": "Upkeep.toc",
+      "license": "MIT",
+      "licenseSha256": "695afab623fc23d689a27ffe553b4a26e012f8c397f130482e4f1534b937046b",
+      "licenseUrl": "https://github.com/marhag87/ForeverAddons/blob/fd10770648c28f8f035a51556e9c78cf101ddf9e/LICENSE",
+      "source": "https://github.com/marhag87/ForeverAddons/tree/fd10770648c28f8f035a51556e9c78cf101ddf9e",
+      "revision": "fd10770648c28f8f035a51556e9c78cf101ddf9e",
+      "sha256": "06e1eb859ae4fd02da64cc52ac09b15de6b3546e6c676bf1caf69074cb75fa8a",
+      "size": 25263,
+      "dependencies": [],
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-5ae2978570aabf0ebd24/Upkeep.zip"
+    },
+    {
+      "id": "wayfarer",
+      "name": "Wayfarer",
+      "category": "Quests & leveling",
+      "author": "tuma",
+      "version": "0.5.4",
+      "interfaces": [
+        16001
+      ],
+      "folders": [
+        "Wayfarer"
+      ],
+      "toc": "Wayfarer.toc",
+      "license": "MIT",
+      "licenseSha256": "2783f69d52a7e7e0fa3580e39f23335f0dc74561b18b814fd7109f05cafb9819",
+      "licenseUrl": "https://github.com/sirTurbisCZ/wow-forever-addons/blob/45aea8c2f2924d5ed639e2de3da5c19a753b9205/LICENSE",
+      "source": "https://github.com/sirTurbisCZ/wow-forever-addons/tree/45aea8c2f2924d5ed639e2de3da5c19a753b9205",
+      "revision": "45aea8c2f2924d5ed639e2de3da5c19a753b9205",
+      "sha256": "3a97b5ff6c5fd15c0b629f14a1fdb698b59df1b43ee475754c052bf52d044498",
+      "size": 107798,
+      "dependencies": [],
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-5ae2978570aabf0ebd24/Wayfarer.zip"
+    },
+    {
+      "id": "wowdispel",
+      "name": "WowDispel",
+      "category": "Combat & groups",
+      "author": "Anders",
+      "version": "1.0.0",
+      "interfaces": [
+        16001
+      ],
+      "folders": [
+        "WowDispel"
+      ],
+      "toc": "WowDispel.toc",
+      "license": "MIT",
+      "licenseSha256": "054a88d41b658b7109643733c11b718c5a084c1d5c7377014832f923d34beb7d",
+      "licenseUrl": "https://github.com/anders88/wowforeveraddons/blob/f44e388db88b1eef39feee39e62e0e40ba99e5d0/LICENSE",
+      "source": "https://github.com/anders88/wowforeveraddons/tree/f44e388db88b1eef39feee39e62e0e40ba99e5d0",
+      "revision": "f44e388db88b1eef39feee39e62e0e40ba99e5d0",
+      "sha256": "0911de0cf3a6addae77307d046200adb026702317e5a1fd881a1966f90487b7a",
+      "size": 7996,
+      "dependencies": [],
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-5ae2978570aabf0ebd24/WowDispel.zip"
+    },
+    {
+      "id": "wowmarker",
+      "name": "wowmarker",
+      "category": "Interface",
+      "author": "Anders",
+      "version": "1.0.0",
+      "interfaces": [
+        16001
+      ],
+      "folders": [
+        "wowmarker"
+      ],
+      "toc": "wowmarker.toc",
+      "license": "MIT",
+      "licenseSha256": "054a88d41b658b7109643733c11b718c5a084c1d5c7377014832f923d34beb7d",
+      "licenseUrl": "https://github.com/anders88/wowforeveraddons/blob/f44e388db88b1eef39feee39e62e0e40ba99e5d0/LICENSE",
+      "source": "https://github.com/anders88/wowforeveraddons/tree/f44e388db88b1eef39feee39e62e0e40ba99e5d0",
+      "revision": "f44e388db88b1eef39feee39e62e0e40ba99e5d0",
+      "sha256": "c01deea89e3044de57a17b0e55a31e2fcf3c7406c0f650e226adbb9c59d39dba",
+      "size": 3560,
+      "dependencies": [],
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-5ae2978570aabf0ebd24/wowmarker.zip"
+    },
+    {
+      "id": "xpcard",
+      "name": "XPCard",
+      "category": "Quests & leveling",
+      "author": "Kimichin98",
+      "version": "0.1.0",
+      "interfaces": [
+        16001
+      ],
+      "folders": [
+        "XPCard"
+      ],
+      "toc": "XPCard.toc",
+      "license": "MIT",
+      "licenseSha256": "4430c0c33eb4216f9522dad280ca7c0e1568a1648f3a00153c2227db0d59dba4",
+      "licenseUrl": "https://github.com/Kimichin98/xpcard/blob/363ca6479bd5600e21867f832ff2c0773214c740/LICENSE",
+      "source": "https://github.com/Kimichin98/xpcard/tree/363ca6479bd5600e21867f832ff2c0773214c740",
+      "revision": "363ca6479bd5600e21867f832ff2c0773214c740",
+      "sha256": "9a6a1a07687a4b828466d31ba0a89bdb50144c08a9bca747671f8ab25251c34e",
+      "size": 13283,
+      "dependencies": [],
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-5ae2978570aabf0ebd24/XPCard.zip"
+    },
+    {
+      "id": "zeppelinsigns",
+      "name": "ZeppelinSigns",
+      "category": "Maps",
+      "author": "Martin",
+      "version": "1.0.0",
+      "interfaces": [
+        16001
+      ],
+      "folders": [
+        "ZeppelinSigns"
+      ],
+      "toc": "ZeppelinSigns.toc",
+      "license": "MIT",
+      "licenseSha256": "695afab623fc23d689a27ffe553b4a26e012f8c397f130482e4f1534b937046b",
+      "licenseUrl": "https://github.com/marhag87/ForeverAddons/blob/fd10770648c28f8f035a51556e9c78cf101ddf9e/LICENSE",
+      "source": "https://github.com/marhag87/ForeverAddons/tree/fd10770648c28f8f035a51556e9c78cf101ddf9e",
+      "revision": "fd10770648c28f8f035a51556e9c78cf101ddf9e",
+      "sha256": "87160eadda1f67de4518d915af29bd901af3ce0905497ebcf385e5c4cea45c85",
+      "size": 4177,
+      "dependencies": [],
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-5ae2978570aabf0ebd24/ZeppelinSigns.zip"
+    }
+  ]
 }
