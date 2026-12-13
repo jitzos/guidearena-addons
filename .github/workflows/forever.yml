@@ -1,0 +1,24 @@
+name: Forever catalogue
+on:
+  workflow_dispatch:
+  push:
+    paths: ['approved.json', 'sync.py', '.github/workflows/forever.yml']
+    branches: [main]
+  schedule:
+    - cron: '21 4 * * 2'
+permissions:
+  contents: write
+concurrency: forever-catalog
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check approved packages
+        if: hashFiles('sync.py', 'approved.json') != '' && hashFiles('sync.py') != '' && hashFiles('approved.json') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 sync.py
