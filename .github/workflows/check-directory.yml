@@ -1,0 +1,37 @@
+name: Check public Forever directory
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/check-directory.yml']
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - run: |
+          python3 - <<'PY'
+          import json, urllib.request, time, hashlib
+          items = json.load(open('catalog/forever.json'))['addons']
+          assert items
+          for i in range(10):
+              with urllib.request.urlopen('https://guidearena.net/forever/addons-ui/',timeout=15) as page:
+                  html = page.read().decode()
+              count = sum(('href="'+item['downloadUrl']+'"') in html for item in items)
+              print('Live ZIP links',count,'of',len(items),flush=True)
+              if count == len(items) and 'Search addons or authors' in html:
+                  break
+              time.sleep(20)
+          else:
+              raise SystemExit('Directory not current')
+          item=items[0]
+          assert item['downloadUrl'].startswith('https://github.com/jitzos/guidearena-addons/releases/download/')
+          with urllib.request.urlopen(item['downloadUrl'],timeout=20) as f:
+              assert hashlib.sha256(f.read(16000000)).hexdigest()==item['sha256']
+          print('Verified',item['name'])
+          PY
