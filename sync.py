@@ -1,5 +1,5 @@
 """Build installable, source-only Forever ZIPs. Never execute upstream files."""
-import base64, hashlib, io, json, pathlib, re, subprocess, tempfile, urllib.request, zipfile
+import os, base64, hashlib, io, json, pathlib, re, subprocess, tempfile, urllib.request, zipfile
 
 REPO = "jitzos/guidearena-addons"
 MIT = "permissionisherebygrantedfreeofchargetoanypersonobtainingacopyofthissoftwareandassociateddocumentationfilesthesoftwaretodealinthesoftwarewithoutrestrictionincludingwithoutlimitationtherightstousecopymodifymergepublishdistributesublicenseandorsellcopiesofthesoftwareandtopermitpersonstowhomthesoftwareisfurnishedtodososubjecttothefollowingconditionstheabovecopyrightnoticeandthispermissionnoticeshallbeincludedinallcopiesorsubstantialportionsofthesoftwarethesoftwareisprovidedasiswithoutwarrantyofanykindexpressorimpliedincludingbutnotlimitedtothewarrantiesofmerchantabilityfitnessforaparticularpurposeandnoninfringementinnoeventshalltheauthorsorcopyrightholdersbeliableforanyclaimdamagesorotherliabilitywhetherinanactionofcontracttortorotherwisearisingfromoutoforinconnectionwiththesoftwareortheuseorotherdealingsinthesoftware"
@@ -107,7 +107,7 @@ def main():
         except Exception as e:
             print('Held',toc,str(e)[:80])
     print('Validated',len(changed),list(changed))
-    if not changed or not pathlib.Path('publish.enabled').exists():
+    if not changed:
         return
     tag = 'forever-'+sha(json.dumps([x['sha256'] for x in items.values()]).encode())[:20]
     with tempfile.TemporaryDirectory() as tmp:
@@ -123,7 +123,7 @@ def main():
             require(sha(read_url(url))==item['sha256'],'release mismatch')
             item['downloadUrl'] = url
     catalog['addons'] = sorted(items.values(),key=lambda x:x['id'])
-    payload = dict(message='Refresh verified Forever downloads',sha=gh('api',f'repos/{REPO}/contents/{path}','--jq','.sha').decode().strip(),
+    payload = dict(message='Refresh verified Forever downloads',sha=gh('api',f'repos/{REPO}/contents/{path}?ref='+os.environ['GITHUB_SHA'],'--jq','.sha').decode().strip(),
                    content=base64.b64encode((json.dumps(catalog,indent=2)+'\n').encode()).decode())
     gh('api','-X','PUT',f'repos/{REPO}/contents/{path}','--input','-',data=json.dumps(payload).encode())
 
