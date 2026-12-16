@@ -191,7 +191,7 @@
       "name": "CraftGlance",
       "category": "Professions",
       "author": "Birt-tirb",
-      "version": "0.5.0",
+      "version": "0.6.0",
       "interfaces": [
         16001
       ],
@@ -201,13 +201,13 @@
       "toc": "CraftGlance_Camelot.toc",
       "license": "MIT",
       "licenseSha256": "2a6dd31c8bb24a0d2bc50564dc460ca94f86e7cb2cafa43050c828e3dc06b80f",
-      "licenseUrl": "https://github.com/Birt-tirb/CraftGlance/blob/08d2e58e2ef92c2e5593326956a7ba890a831789/LICENSE",
-      "source": "https://github.com/Birt-tirb/CraftGlance/tree/08d2e58e2ef92c2e5593326956a7ba890a831789",
-      "revision": "08d2e58e2ef92c2e5593326956a7ba890a831789",
-      "sha256": "a55a4ec2e60d984241691ff566f62cb45b793c6576ca81e7b6b7811a38430235",
-      "size": 13501,
+      "licenseUrl": "https://github.com/Birt-tirb/CraftGlance/blob/c978717dd660686c82ddaafea140023768ca95b5/LICENSE",
+      "source": "https://github.com/Birt-tirb/CraftGlance/tree/c978717dd660686c82ddaafea140023768ca95b5",
+      "revision": "c978717dd660686c82ddaafea140023768ca95b5",
+      "sha256": "156a6269435c6828b502134585a3394e786eaa85412deedfaa2da7de1a7e1dec",
+      "size": 20611,
       "dependencies": [],
-      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-5ae2978570aabf0ebd24/CraftGlance.zip"
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-34ca51208f2768d9a98d/CraftGlance.zip"
     },
     {
       "id": "craftinginfo",
@@ -237,7 +237,7 @@
       "name": "CraftTimers",
       "category": "Professions",
       "author": "Martin",
-      "version": "1.0.5",
+      "version": "1.0.6",
       "interfaces": [
         16001
       ],
@@ -247,13 +247,13 @@
       "toc": "CraftTimers.toc",
       "license": "MIT",
       "licenseSha256": "695afab623fc23d689a27ffe553b4a26e012f8c397f130482e4f1534b937046b",
-      "licenseUrl": "https://github.com/marhag87/ForeverAddons/blob/fd10770648c28f8f035a51556e9c78cf101ddf9e/LICENSE",
-      "source": "https://github.com/marhag87/ForeverAddons/tree/fd10770648c28f8f035a51556e9c78cf101ddf9e",
-      "revision": "fd10770648c28f8f035a51556e9c78cf101ddf9e",
-      "sha256": "13e25e477c2b0c61ccac2c806985c9b58a0fb232a1c7560b6211e38c8884f22d",
-      "size": 10027,
+      "licenseUrl": "https://github.com/marhag87/ForeverAddons/blob/5c11e76680565167e262b67ef4d18ba619d5b403/LICENSE",
+      "source": "https://github.com/marhag87/ForeverAddons/tree/5c11e76680565167e262b67ef4d18ba619d5b403",
+      "revision": "5c11e76680565167e262b67ef4d18ba619d5b403",
+      "sha256": "aece690ad2534b39a841e4d527c1d0922b52e8e566203f51ad764ba601293079",
+      "size": 11134,
       "dependencies": [],
-      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-5ae2978570aabf0ebd24/CraftTimers.zip"
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-34ca51208f2768d9a98d/CraftTimers.zip"
     },
     {
       "id": "farmtracker",
@@ -720,7 +720,7 @@
       "name": "MehloBags",
       "category": "Gear & bags",
       "author": "Mehl",
-      "version": "0.4.2",
+      "version": "0.4.3",
       "interfaces": [
         16001
       ],
@@ -730,20 +730,20 @@
       "toc": "MehloBags.toc",
       "license": "MIT",
       "licenseSha256": "7ed888a4e496b94a48da0b7ff42caf85af5ae1924ae77fcb40736e99cc2f247f",
-      "licenseUrl": "https://github.com/ildan-ai/wow-forever/blob/e03b4ce499e780d616baac9fe1a2c8e817c3e5eb/LICENSE",
-      "source": "https://github.com/ildan-ai/wow-forever/tree/e03b4ce499e780d616baac9fe1a2c8e817c3e5eb",
-      "revision": "e03b4ce499e780d616baac9fe1a2c8e817c3e5eb",
-      "sha256": "71ca8b3aa184a2f1ca1f628c9031abce73afbcf94a74d51aa60344e5eb10428a",
-      "size": 54140,
+      "licenseUrl": "https://github.com/ildan-ai/wow-forever/blob/807a961c96dfe9b7607292fbfffa8708e55c7a86/LICENSE",
+      "source": "https://github.com/ildan-ai/wow-forever/tree/807a961c96dfe9b7607292fbfffa8708e55c7a86",
+      "revision": "807a961c96dfe9b7607292fbfffa8708e55c7a86",
+      "sha256": "abc534b8d224525d1b20cef0eab1f259480aba571a3c00da69f63502bd03fb76",
+      "size": 54310,
       "dependencies": [],
-      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-5ae2978570aabf0ebd24/MehloBags.zip"
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-34ca51208f2768d9a98d/MehloBags.zip"
     },
     {
       "id": "mehlogear",
       "name": "MehloGear",
       "category": "Gear & bags",
       "author": "Mehl",
-      "version": "0.4.0",
+      "version": "0.5.0",
       "interfaces": [
         16001
       ],
@@ -753,13 +753,13 @@
       "toc": "MehloGear.toc",
       "license": "MIT",
       "licenseSha256": "7ed888a4e496b94a48da0b7ff42caf85af5ae1924ae77fcb40736e99cc2f247f",
-      "licenseUrl": "https://github.com/ildan-ai/wow-forever/blob/e03b4ce499e780d616baac9fe1a2c8e817c3e5eb/LICENSE",
-      "source": "https://github.com/ildan-ai/wow-forever/tree/e03b4ce499e780d616baac9fe1a2c8e817c3e5eb",
-      "revision": "e03b4ce499e780d616baac9fe1a2c8e817c3e5eb",
-      "sha256": "6d33f4be32a3b768903514d2be033c34dcb320ffd3f0b6ddf6ffeae38379bcb6",
-      "size": 48732,
+      "licenseUrl": "https://github.com/ildan-ai/wow-forever/blob/807a961c96dfe9b7607292fbfffa8708e55c7a86/LICENSE",
+      "source": "https://github.com/ildan-ai/wow-forever/tree/807a961c96dfe9b7607292fbfffa8708e55c7a86",
+      "revision": "807a961c96dfe9b7607292fbfffa8708e55c7a86",
+      "sha256": "edb43da05ffd95d40ca88ef5dbb89388818b443a4766870374e3ad902af880f9",
+      "size": 49745,
       "dependencies": [],
-      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-5ae2978570aabf0ebd24/MehloGear.zip"
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-34ca51208f2768d9a98d/MehloGear.zip"
     },
     {
       "id": "mehlomarket",
@@ -1088,7 +1088,7 @@
       "name": "SoggyAnvil",
       "category": "Professions",
       "author": "Murloc Bath Water",
-      "version": "1.10.1",
+      "version": "1.11.0",
       "interfaces": [
         16001
       ],
@@ -1098,13 +1098,13 @@
       "toc": "SoggyAnvil.toc",
       "license": "MIT",
       "licenseSha256": "f53d798fb04e5746a95d7e840818d67d76480ee0168981d11f96875b095d20fd",
-      "licenseUrl": "https://github.com/Gomezplay/soggy-anvil/blob/e8b38369fa756bf33dea8609ad0e04cb6091ebba/LICENSE",
-      "source": "https://github.com/Gomezplay/soggy-anvil/tree/e8b38369fa756bf33dea8609ad0e04cb6091ebba",
-      "revision": "e8b38369fa756bf33dea8609ad0e04cb6091ebba",
-      "sha256": "1589e0a761d2802df1b0e52b6863399c33ee7119a979373e07fe774970f2a51f",
-      "size": 81299,
+      "licenseUrl": "https://github.com/Gomezplay/soggy-anvil/blob/f9923559b95239c8ae616a95f04c122395d8fdf3/LICENSE",
+      "source": "https://github.com/Gomezplay/soggy-anvil/tree/f9923559b95239c8ae616a95f04c122395d8fdf3",
+      "revision": "f9923559b95239c8ae616a95f04c122395d8fdf3",
+      "sha256": "262d361ec13109a787f94efc0994ff1dd6b5c9261e74e53214e08ee0c34d52df",
+      "size": 86110,
       "dependencies": [],
-      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-5ae2978570aabf0ebd24/SoggyAnvil.zip"
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-34ca51208f2768d9a98d/SoggyAnvil.zip"
     },
     {
       "id": "specgearswap",
@@ -1157,7 +1157,7 @@
       "name": "Tandem",
       "category": "Interface",
       "author": "Martin",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "interfaces": [
         16001
       ],
@@ -1167,13 +1167,13 @@
       "toc": "Tandem.toc",
       "license": "MIT",
       "licenseSha256": "695afab623fc23d689a27ffe553b4a26e012f8c397f130482e4f1534b937046b",
-      "licenseUrl": "https://github.com/marhag87/ForeverAddons/blob/fd10770648c28f8f035a51556e9c78cf101ddf9e/LICENSE",
-      "source": "https://github.com/marhag87/ForeverAddons/tree/fd10770648c28f8f035a51556e9c78cf101ddf9e",
-      "revision": "fd10770648c28f8f035a51556e9c78cf101ddf9e",
-      "sha256": "9c5907c30201c96d5106585023431a8b9d30648370e3f2b91a1162bafeb18df0",
-      "size": 14450,
+      "licenseUrl": "https://github.com/marhag87/ForeverAddons/blob/5c11e76680565167e262b67ef4d18ba619d5b403/LICENSE",
+      "source": "https://github.com/marhag87/ForeverAddons/tree/5c11e76680565167e262b67ef4d18ba619d5b403",
+      "revision": "5c11e76680565167e262b67ef4d18ba619d5b403",
+      "sha256": "c90edcb207e6099f08de6d15c8d13062fdba78e534603cf4efc0847a6180d3c8",
+      "size": 15373,
       "dependencies": [],
-      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-5ae2978570aabf0ebd24/Tandem.zip"
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-34ca51208f2768d9a98d/Tandem.zip"
     },
     {
       "id": "trinketqueue",
