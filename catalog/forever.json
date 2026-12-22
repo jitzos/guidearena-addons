@@ -191,7 +191,7 @@
       "name": "CraftGlance",
       "category": "Professions",
       "author": "Birt-tirb",
-      "version": "0.6.0",
+      "version": "0.6.3",
       "interfaces": [
         16001
       ],
@@ -201,13 +201,13 @@
       "toc": "CraftGlance_Camelot.toc",
       "license": "MIT",
       "licenseSha256": "2a6dd31c8bb24a0d2bc50564dc460ca94f86e7cb2cafa43050c828e3dc06b80f",
-      "licenseUrl": "https://github.com/Birt-tirb/CraftGlance/blob/c978717dd660686c82ddaafea140023768ca95b5/LICENSE",
-      "source": "https://github.com/Birt-tirb/CraftGlance/tree/c978717dd660686c82ddaafea140023768ca95b5",
-      "revision": "c978717dd660686c82ddaafea140023768ca95b5",
-      "sha256": "156a6269435c6828b502134585a3394e786eaa85412deedfaa2da7de1a7e1dec",
-      "size": 20611,
+      "licenseUrl": "https://github.com/Birt-tirb/CraftGlance/blob/f252a1b0714a8d1f01eeeb234c481a673a0ca359/LICENSE",
+      "source": "https://github.com/Birt-tirb/CraftGlance/tree/f252a1b0714a8d1f01eeeb234c481a673a0ca359",
+      "revision": "f252a1b0714a8d1f01eeeb234c481a673a0ca359",
+      "sha256": "02381e041ffbf3b051f0389c8750a8472197b98381db96a3e9e66ba9ca42bbcb",
+      "size": 24876,
       "dependencies": [],
-      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-34ca51208f2768d9a98d/CraftGlance.zip"
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-193e97c0bfb2d9cf7918/CraftGlance.zip"
     },
     {
       "id": "craftinginfo",
@@ -720,7 +720,7 @@
       "name": "MehloBags",
       "category": "Gear & bags",
       "author": "Mehl",
-      "version": "0.4.3",
+      "version": "0.5.0",
       "interfaces": [
         16001
       ],
@@ -730,20 +730,20 @@
       "toc": "MehloBags.toc",
       "license": "MIT",
       "licenseSha256": "7ed888a4e496b94a48da0b7ff42caf85af5ae1924ae77fcb40736e99cc2f247f",
-      "licenseUrl": "https://github.com/ildan-ai/wow-forever/blob/807a961c96dfe9b7607292fbfffa8708e55c7a86/LICENSE",
-      "source": "https://github.com/ildan-ai/wow-forever/tree/807a961c96dfe9b7607292fbfffa8708e55c7a86",
-      "revision": "807a961c96dfe9b7607292fbfffa8708e55c7a86",
-      "sha256": "abc534b8d224525d1b20cef0eab1f259480aba571a3c00da69f63502bd03fb76",
-      "size": 54310,
+      "licenseUrl": "https://github.com/ildan-ai/wow-forever/blob/184db0241b03abd324a2a7a29344dc7893e12bc2/LICENSE",
+      "source": "https://github.com/ildan-ai/wow-forever/tree/184db0241b03abd324a2a7a29344dc7893e12bc2",
+      "revision": "184db0241b03abd324a2a7a29344dc7893e12bc2",
+      "sha256": "a6f12a1b6d3359798f5373d74f50663f3d667a1460b89776c6e78b5e6967abe3",
+      "size": 54648,
       "dependencies": [],
-      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-34ca51208f2768d9a98d/MehloBags.zip"
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-193e97c0bfb2d9cf7918/MehloBags.zip"
     },
     {
       "id": "mehlogear",
       "name": "MehloGear",
       "category": "Gear & bags",
       "author": "Mehl",
-      "version": "0.5.0",
+      "version": "0.7.0",
       "interfaces": [
         16001
       ],
@@ -753,20 +753,20 @@
       "toc": "MehloGear.toc",
       "license": "MIT",
       "licenseSha256": "7ed888a4e496b94a48da0b7ff42caf85af5ae1924ae77fcb40736e99cc2f247f",
-      "licenseUrl": "https://github.com/ildan-ai/wow-forever/blob/807a961c96dfe9b7607292fbfffa8708e55c7a86/LICENSE",
-      "source": "https://github.com/ildan-ai/wow-forever/tree/807a961c96dfe9b7607292fbfffa8708e55c7a86",
-      "revision": "807a961c96dfe9b7607292fbfffa8708e55c7a86",
-      "sha256": "edb43da05ffd95d40ca88ef5dbb89388818b443a4766870374e3ad902af880f9",
-      "size": 49745,
+      "licenseUrl": "https://github.com/ildan-ai/wow-forever/blob/184db0241b03abd324a2a7a29344dc7893e12bc2/LICENSE",
+      "source": "https://github.com/ildan-ai/wow-forever/tree/184db0241b03abd324a2a7a29344dc7893e12bc2",
+      "revision": "184db0241b03abd324a2a7a29344dc7893e12bc2",
+      "sha256": "78361557fb668569a09949057e3a03adc20234e9ef69bf27ecfda8bede61f449",
+      "size": 80846,
       "dependencies": [],
-      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-34ca51208f2768d9a98d/MehloGear.zip"
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-193e97c0bfb2d9cf7918/MehloGear.zip"
     },
     {
       "id": "mehlomarket",
       "name": "MehloMarket",
       "category": "Economy",
       "author": "Mehl",
-      "version": "0.4.1",
+      "version": "0.6.0",
       "interfaces": [
         16001
       ],
@@ -776,13 +776,13 @@
       "toc": "MehloMarket.toc",
       "license": "MIT",
       "licenseSha256": "7ed888a4e496b94a48da0b7ff42caf85af5ae1924ae77fcb40736e99cc2f247f",
-      "licenseUrl": "https://github.com/ildan-ai/wow-forever/blob/e03b4ce499e780d616baac9fe1a2c8e817c3e5eb/LICENSE",
-      "source": "https://github.com/ildan-ai/wow-forever/tree/e03b4ce499e780d616baac9fe1a2c8e817c3e5eb",
-      "revision": "e03b4ce499e780d616baac9fe1a2c8e817c3e5eb",
-      "sha256": "3001e3c21b7eef1f928b766e7c46d29950d803942c1a845ce8ca406b12f2ff59",
-      "size": 39830,
+      "licenseUrl": "https://github.com/ildan-ai/wow-forever/blob/184db0241b03abd324a2a7a29344dc7893e12bc2/LICENSE",
+      "source": "https://github.com/ildan-ai/wow-forever/tree/184db0241b03abd324a2a7a29344dc7893e12bc2",
+      "revision": "184db0241b03abd324a2a7a29344dc7893e12bc2",
+      "sha256": "b90d6f200c46242d551a2650cee8bb6fa641b2427ca3237512365690761f4e65",
+      "size": 45852,
       "dependencies": [],
-      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-5ae2978570aabf0ebd24/MehloMarket.zip"
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-193e97c0bfb2d9cf7918/MehloMarket.zip"
     },
     {
       "id": "mehloquests",
@@ -812,7 +812,7 @@
       "name": "MehloSkills",
       "category": "Professions",
       "author": "Mehl",
-      "version": "0.5.1",
+      "version": "0.9.0",
       "interfaces": [
         16001
       ],
@@ -822,20 +822,20 @@
       "toc": "MehloSkills.toc",
       "license": "MIT",
       "licenseSha256": "7ed888a4e496b94a48da0b7ff42caf85af5ae1924ae77fcb40736e99cc2f247f",
-      "licenseUrl": "https://github.com/ildan-ai/wow-forever/blob/e03b4ce499e780d616baac9fe1a2c8e817c3e5eb/LICENSE",
-      "source": "https://github.com/ildan-ai/wow-forever/tree/e03b4ce499e780d616baac9fe1a2c8e817c3e5eb",
-      "revision": "e03b4ce499e780d616baac9fe1a2c8e817c3e5eb",
-      "sha256": "7cf5802ea74be5080bcd277bfe712a85917c8abfa92121655355f68d16ecc283",
-      "size": 61699,
+      "licenseUrl": "https://github.com/ildan-ai/wow-forever/blob/184db0241b03abd324a2a7a29344dc7893e12bc2/LICENSE",
+      "source": "https://github.com/ildan-ai/wow-forever/tree/184db0241b03abd324a2a7a29344dc7893e12bc2",
+      "revision": "184db0241b03abd324a2a7a29344dc7893e12bc2",
+      "sha256": "ae730683e1631d3443dc3949fa78d4ffe7bf468e27ee746fc4b80efe6d29b075",
+      "size": 151199,
       "dependencies": [],
-      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-5ae2978570aabf0ebd24/MehloSkills.zip"
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-193e97c0bfb2d9cf7918/MehloSkills.zip"
     },
     {
       "id": "meiodps",
       "name": "MeioDPS",
       "category": "Combat & groups",
       "author": "MeioNeiz",
-      "version": "1.4.0",
+      "version": "1.5.1",
       "interfaces": [
         16001
       ],
@@ -845,20 +845,20 @@
       "toc": "MeioDPS.toc",
       "license": "MIT",
       "licenseSha256": "e91522d7d61173d0204f8a61f508d461cb1134badbe8d3827c5569365f39f0d4",
-      "licenseUrl": "https://github.com/MeioNeiz/MeioDPS/blob/3d200d16622f14a0d22f6f9d6dd7ed038cf98740/LICENSE",
-      "source": "https://github.com/MeioNeiz/MeioDPS/tree/3d200d16622f14a0d22f6f9d6dd7ed038cf98740",
-      "revision": "3d200d16622f14a0d22f6f9d6dd7ed038cf98740",
-      "sha256": "4145a207d6a249753523342e439e6622578066ce5291e623f3c7c74d00b01ced",
-      "size": 48923,
+      "licenseUrl": "https://github.com/MeioNeiz/MeioDPS/blob/e095c90511261afd26a7af7b05d55a3d6c4c5092/LICENSE",
+      "source": "https://github.com/MeioNeiz/MeioDPS/tree/e095c90511261afd26a7af7b05d55a3d6c4c5092",
+      "revision": "e095c90511261afd26a7af7b05d55a3d6c4c5092",
+      "sha256": "155fcc6d329407340e2371acbc1cddc88ecd78ecf2d907bb520286f9fd63e770",
+      "size": 49178,
       "dependencies": [],
-      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-5ae2978570aabf0ebd24/MeioDPS.zip"
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-193e97c0bfb2d9cf7918/MeioDPS.zip"
     },
     {
       "id": "meionextstop",
       "name": "MeioNextStop",
       "category": "Quests & leveling",
       "author": "MeioNeiz",
-      "version": "2.1.0",
+      "version": "2.2.0",
       "interfaces": [
         16001
       ],
@@ -868,13 +868,13 @@
       "toc": "MeioNextStop.toc",
       "license": "MIT",
       "licenseSha256": "e91522d7d61173d0204f8a61f508d461cb1134badbe8d3827c5569365f39f0d4",
-      "licenseUrl": "https://github.com/MeioNeiz/MeioNextStop/blob/7b6347ef601d198e354b3aa4451653e4a3901247/LICENSE",
-      "source": "https://github.com/MeioNeiz/MeioNextStop/tree/7b6347ef601d198e354b3aa4451653e4a3901247",
-      "revision": "7b6347ef601d198e354b3aa4451653e4a3901247",
-      "sha256": "80e6ede3d7e43bc226c052141c5043dc4494d72841f0cc8697f5e68414e21b5c",
-      "size": 7297,
+      "licenseUrl": "https://github.com/MeioNeiz/MeioNextStop/blob/6ef46f28ef420f6cff80b94ea39f2942f7510944/LICENSE",
+      "source": "https://github.com/MeioNeiz/MeioNextStop/tree/6ef46f28ef420f6cff80b94ea39f2942f7510944",
+      "revision": "6ef46f28ef420f6cff80b94ea39f2942f7510944",
+      "sha256": "3d3458f54a4e57d3adefa36dbf29d246257041f2baa9554073030f98d2721e8f",
+      "size": 7492,
       "dependencies": [],
-      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-5ae2978570aabf0ebd24/MeioNextStop.zip"
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-193e97c0bfb2d9cf7918/MeioNextStop.zip"
     },
     {
       "id": "muster",
@@ -914,13 +914,13 @@
       "toc": "NavtokDiscord.toc",
       "license": "MIT",
       "licenseSha256": "4ec6fc66dea29dce6b65c7ce20aa15e7c0ab06784e45c18e245e82bc7a2c35f8",
-      "licenseUrl": "https://github.com/vebbbbb/addon-discord/blob/003f01bdecabd8e7af1b1a44fee40e627fa65476/LICENSE",
-      "source": "https://github.com/vebbbbb/addon-discord/tree/003f01bdecabd8e7af1b1a44fee40e627fa65476",
-      "revision": "003f01bdecabd8e7af1b1a44fee40e627fa65476",
-      "sha256": "f8351087f4c4745328241e7c10a3053d1d807a60d4e15de21a5449bfc1a62009",
-      "size": 80183,
+      "licenseUrl": "https://github.com/vebbbbb/addon-discord/blob/0cb6331fe554fb1bf6ac48d89517304d8dbf39d9/LICENSE",
+      "source": "https://github.com/vebbbbb/addon-discord/tree/0cb6331fe554fb1bf6ac48d89517304d8dbf39d9",
+      "revision": "0cb6331fe554fb1bf6ac48d89517304d8dbf39d9",
+      "sha256": "a963fcb26989cc26e5d731e3855f47e2c3db226f5eacca0d3da238fae4087355",
+      "size": 83824,
       "dependencies": [],
-      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-5ae2978570aabf0ebd24/NavtokDiscord.zip"
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-193e97c0bfb2d9cf7918/NavtokDiscord.zip"
     },
     {
       "id": "numberfields",
@@ -1157,7 +1157,7 @@
       "name": "Tandem",
       "category": "Interface",
       "author": "Martin",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "interfaces": [
         16001
       ],
@@ -1167,20 +1167,20 @@
       "toc": "Tandem.toc",
       "license": "MIT",
       "licenseSha256": "695afab623fc23d689a27ffe553b4a26e012f8c397f130482e4f1534b937046b",
-      "licenseUrl": "https://github.com/marhag87/ForeverAddons/blob/5c11e76680565167e262b67ef4d18ba619d5b403/LICENSE",
-      "source": "https://github.com/marhag87/ForeverAddons/tree/5c11e76680565167e262b67ef4d18ba619d5b403",
-      "revision": "5c11e76680565167e262b67ef4d18ba619d5b403",
-      "sha256": "c90edcb207e6099f08de6d15c8d13062fdba78e534603cf4efc0847a6180d3c8",
-      "size": 15373,
+      "licenseUrl": "https://github.com/marhag87/ForeverAddons/blob/931fc39a8a3fd23da9d3abc185a418d542b66d25/LICENSE",
+      "source": "https://github.com/marhag87/ForeverAddons/tree/931fc39a8a3fd23da9d3abc185a418d542b66d25",
+      "revision": "931fc39a8a3fd23da9d3abc185a418d542b66d25",
+      "sha256": "85b80e262c8d8f2d51d47e0c4b3890d35b3317929e03e0e5a73760b76fc3b616",
+      "size": 15741,
       "dependencies": [],
-      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-34ca51208f2768d9a98d/Tandem.zip"
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-193e97c0bfb2d9cf7918/Tandem.zip"
     },
     {
       "id": "trinketqueue",
       "name": "TrinketQueue",
       "category": "Gear & bags",
       "author": "Martin",
-      "version": "1.2",
+      "version": "1.3",
       "interfaces": [
         16001
       ],
@@ -1190,13 +1190,13 @@
       "toc": "TrinketQueue.toc",
       "license": "MIT",
       "licenseSha256": "695afab623fc23d689a27ffe553b4a26e012f8c397f130482e4f1534b937046b",
-      "licenseUrl": "https://github.com/marhag87/ForeverAddons/blob/fd10770648c28f8f035a51556e9c78cf101ddf9e/LICENSE",
-      "source": "https://github.com/marhag87/ForeverAddons/tree/fd10770648c28f8f035a51556e9c78cf101ddf9e",
-      "revision": "fd10770648c28f8f035a51556e9c78cf101ddf9e",
-      "sha256": "b3bc38f78411684db141de03f6f6873639433e2b2a821bc1134b93e9c1f00773",
-      "size": 9123,
+      "licenseUrl": "https://github.com/marhag87/ForeverAddons/blob/931fc39a8a3fd23da9d3abc185a418d542b66d25/LICENSE",
+      "source": "https://github.com/marhag87/ForeverAddons/tree/931fc39a8a3fd23da9d3abc185a418d542b66d25",
+      "revision": "931fc39a8a3fd23da9d3abc185a418d542b66d25",
+      "sha256": "18dba044e0a0fada93dd0b257da63761d8121892b64176222589934d07dea00b",
+      "size": 11565,
       "dependencies": [],
-      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-5ae2978570aabf0ebd24/TrinketQueue.zip"
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-193e97c0bfb2d9cf7918/TrinketQueue.zip"
     },
     {
       "id": "trueuihide",
@@ -1226,7 +1226,7 @@
       "name": "Upkeep",
       "category": "Combat & groups",
       "author": "Martin",
-      "version": "2.24",
+      "version": "2.27",
       "interfaces": [
         16001
       ],
@@ -1236,13 +1236,13 @@
       "toc": "Upkeep.toc",
       "license": "MIT",
       "licenseSha256": "695afab623fc23d689a27ffe553b4a26e012f8c397f130482e4f1534b937046b",
-      "licenseUrl": "https://github.com/marhag87/ForeverAddons/blob/fd10770648c28f8f035a51556e9c78cf101ddf9e/LICENSE",
-      "source": "https://github.com/marhag87/ForeverAddons/tree/fd10770648c28f8f035a51556e9c78cf101ddf9e",
-      "revision": "fd10770648c28f8f035a51556e9c78cf101ddf9e",
-      "sha256": "06e1eb859ae4fd02da64cc52ac09b15de6b3546e6c676bf1caf69074cb75fa8a",
-      "size": 25263,
+      "licenseUrl": "https://github.com/marhag87/ForeverAddons/blob/931fc39a8a3fd23da9d3abc185a418d542b66d25/LICENSE",
+      "source": "https://github.com/marhag87/ForeverAddons/tree/931fc39a8a3fd23da9d3abc185a418d542b66d25",
+      "revision": "931fc39a8a3fd23da9d3abc185a418d542b66d25",
+      "sha256": "5c843737702fb407a472d3fda25863aa160387d58bb97d4918e9120c99fe78e7",
+      "size": 27079,
       "dependencies": [],
-      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-5ae2978570aabf0ebd24/Upkeep.zip"
+      "downloadUrl": "https://github.com/jitzos/guidearena-addons/releases/download/forever-193e97c0bfb2d9cf7918/Upkeep.zip"
     },
     {
       "id": "wayfarer",
